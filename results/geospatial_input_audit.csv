@@ -1,0 +1,4 @@
+﻿city,status,flags,osm_halo_total,osm_scoring_total,osm_name_missing_halo,osm_healthcare_scoring,osm_education_scoring,osm_grocery_scoring,overture_halo_total,overture_scoring_total,overture_name_missing_halo,overture_healthcare_scoring,overture_education_scoring,overture_grocery_scoring,graph_nodes,graph_edges,graph_components,largest_component_share,ghsl_epoch,ghsl_sum,ghsl_valid_cells,ghsl_positive_cells,ghsl_crs,candidate_matches_halo
+Tashkent,PASS_PROVISIONAL,,1242,545,249,189,86,270,488,211,0,69,98,44,27485,77792,160,0.98181,2020,132799.09,3355,3352,EPSG:4326,114
+Samarkand,PASS_PROVISIONAL,,646,368,161,182,60,126,107,76,0,27,36,13,12301,33638,45,0.99276,2020,182753.66,3268,3268,EPSG:4326,14
+Nukus,REVIEW_REQUIRED,OVERTURE_HEALTHCARE_LOW_SAMPLE;OVERTURE_EDUCATION_LOW_SAMPLE;OVERTURE_GROCERY_LOW_SAMPLE,926,609,76,190,154,265,11,11,0,1,7,3,8588,24220,84,0.96157,2020,169751.79,3315,3212,EPSG:4326,1

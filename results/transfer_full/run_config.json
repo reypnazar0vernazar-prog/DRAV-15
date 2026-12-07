@@ -1,0 +1,99 @@
+{
+  "geographies": [
+    "Tashkent",
+    "Samarkand",
+    "Nukus"
+  ],
+  "mode": "FULL",
+  "planned_inference_unit": "Monte Carlo seed, cities fixed",
+  "primary_test_metric": "paired Static\u2212Adaptive regret at B=10 over heldout AOI",
+  "settings": {
+    "profiles": [
+      "observed_inventory",
+      "service_stress_0.35"
+    ],
+    "scenarios": [
+      "model_consistent",
+      "spatial_heavy",
+      "source_miscalibrated",
+      "label_geo_stress"
+    ],
+    "sens_enable": true,
+    "sens_seeds": [
+      20290101,
+      20290102,
+      20290103,
+      20290104,
+      20290105,
+      20290106
+    ],
+    "test_minutes": [
+      5,
+      8,
+      10
+    ],
+    "test_seeds": [
+      20281201,
+      20281202,
+      20281203,
+      20281204,
+      20281205,
+      20281206,
+      20281207,
+      20281208,
+      20281209,
+      20281210,
+      20281211,
+      20281212,
+      20281213,
+      20281214,
+      20281215,
+      20281216,
+      20281217,
+      20281218,
+      20281219,
+      20281220,
+      20281221,
+      20281222,
+      20281223,
+      20281224,
+      20281225,
+      20281226,
+      20281227,
+      20281228,
+      20281229,
+      20281230
+    ],
+    "train_minutes": [
+      8
+    ],
+    "train_seeds": [
+      20281101,
+      20281102,
+      20281103,
+      20281104,
+      20281105,
+      20281106
+    ],
+    "tune_caps": [
+      4,
+      12,
+      24
+    ],
+    "tune_qs": [
+      0.04,
+      0.08,
+      0.16
+    ]
+  },
+  "source_sha256": {
+    "WP2_C_PROTOCOL_v1_0.md": "dda3172402287e4c7731f32f96ff91693018c1d0ee0329ecdf3b8df5709d6a07",
+    "drav_b2.py": "b96948d737812a9d916d8400f64955eb3ab09bfff376709c1158ad3ef4098c1a",
+    "wp2a_core.py": "71918657bf1cc0a8b9a7920e99ef8c115553368cfaf49acfe3ff087d6e1c79ad",
+    "wp2c_engine.py": "dc3cf159afb90cff31573d44a7c4e16858219616e172419a5ec8ec16eb26e4a2"
+  },
+  "transfer": "hyperparameter-only leave-one-city-out",
+  "truth": "synthetic",
+  "version": "WP2C_v1.0_2026-11-12",
+  "wp1_sha256": "00f3409263e3b70773d32fcf8a610071f383d2cbf98bacd779c6b7cb269aa9db"
+}

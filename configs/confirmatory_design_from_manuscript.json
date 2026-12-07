@@ -1,0 +1,67 @@
+{
+  "status": "Documented manuscript design, not recovered original run_config.json",
+  "cities": [
+    "Tashkent",
+    "Samarkand",
+    "Nukus"
+  ],
+  "minutes": [
+    5,
+    8,
+    10
+  ],
+  "budgets": [
+    0,
+    5,
+    10,
+    20
+  ],
+  "seeds": [
+    20270101,
+    20270102,
+    20270103,
+    20270104,
+    20270105,
+    20270106,
+    20270107,
+    20270108,
+    20270109,
+    20270110,
+    20270111,
+    20270112,
+    20270113,
+    20270114,
+    20270115,
+    20270116,
+    20270117,
+    20270118,
+    20270119,
+    20270120,
+    20270121,
+    20270122,
+    20270123,
+    20270124,
+    20270125,
+    20270126,
+    20270127,
+    20270128,
+    20270129,
+    20270130
+  ],
+  "profiles": [
+    "observed_inventory",
+    "service_stress_0.35"
+  ],
+  "scenarios": [
+    "model_consistent",
+    "spatial_heavy",
+    "source_miscalibrated",
+    "label_geo_stress"
+  ],
+  "evsi_cap": 12,
+  "outage_prior": 0.08,
+  "max_sites": 80,
+  "expected_conditions": 2160,
+  "expected_policy_budget_rows": 60480,
+  "expected_action_rows": 302400
+}

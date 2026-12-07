@@ -1,0 +1,4 @@
+city,mode,status,flags,osm_features,overture_features,matched_pairs,graph_nodes,population_sum_proxy,notes
+Tashkent,live,REVIEW_REQUIRED,LOW_OSM_HEALTHCARE;LOW_OVERTURE_HEALTHCARE;LOW_OSM_EDUCATION;LOW_OVERTURE_EDUCATION;LOW_OSM_GROCERY;LOW_OVERTURE_GROCERY;OSM_GRAPH_UNAVAILABLE,0,0,0,0,132799.1,"Thresholds are PRE-SCREENING gates, not certified geographic coverage; independent POI audit required."
+Samarkand,live,PASS_PROVISIONAL,,646,105,7,12301,182753.7,"Thresholds are PRE-SCREENING gates, not certified geographic coverage; independent POI audit required."
+Nukus,live,REVIEW_REQUIRED,LOW_OSM_HEALTHCARE;LOW_OVERTURE_HEALTHCARE;LOW_OSM_EDUCATION;LOW_OVERTURE_EDUCATION;LOW_OSM_GROCERY;LOW_OVERTURE_GROCERY;OSM_GRAPH_UNAVAILABLE,0,0,0,0,169751.8,"Thresholds are PRE-SCREENING gates, not certified geographic coverage; independent POI audit required."

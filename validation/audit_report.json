@@ -1,0 +1,57 @@
+{
+  "status": "PASS for deposited output checks only",
+  "transfer_source_and_protocol_hashes_match": 4,
+  "transfer_flat_manifest_files": 12,
+  "checkpoints": {
+    "SENS": 1584,
+    "TEST": 8640,
+    "TUNE": 2592
+  },
+  "confirmatory_summary_only": {
+    "adaptive": 0.0026128266032078,
+    "static": 0.0033934830990152,
+    "relative_reduction_percent": 23.00457886570731,
+    "seed_mean_gain": 0.0007806564958073401,
+    "positive_seeds": 29,
+    "seed_inference": {
+      "comparator": "static_DRAV",
+      "independent_monte_carlo_seeds": 30,
+      "mean_competitor_minus_adaptive": 0.0007806564958073401,
+      "direction": "positive favors Adaptive DRAV",
+      "inference_scope": "Fixed 3 WP1 AOIs / modeled scenarios / two synthetic inventories; NOT independent cities or POI accuracy",
+      "ci95_t_lower": 0.0006272956621446813,
+      "ci95_t_upper": 0.0009340173294699989,
+      "ci95_boot_lower": 0.0006364206545705902,
+      "ci95_boot_upper": 0.0009254615037089394,
+      "two_sided_signflip_p": 5e-05,
+      "independent_inference": "SEED_LEVEL_CONDITIONAL"
+    }
+  },
+  "heldout_raw": {
+    "rows": 8640,
+    "paired_conditions": 2160,
+    "adaptive": 0.002235709455672404,
+    "static": 0.003120181852166035,
+    "relative_reduction_percent": 28.346822025121035,
+    "ci95": [
+      0.0006649825554644156,
+      0.001103962237522846
+    ],
+    "mean_runtime_by_arm": {
+      "reference_adaptive": 0.7819070568277762,
+      "reference_static": 0.05964667736249992,
+      "selected_adaptive": 1.009581674539349,
+      "selected_static": 0.05935399118241089
+    }
+  },
+  "sensitivity_raw": {
+    "rows": 3168,
+    "variants": 11,
+    "positive_mean_gains": 11
+  },
+  "limitations": [
+    "Frozen WP1 recovered privately; not distributed in candidate; strict replay discrepancies unresolved",
+    "Confirmatory full audit is separate: validation/audit_confirmatory.py",
+    "No end-to-end rerun or public release validation"
+  ]
+}

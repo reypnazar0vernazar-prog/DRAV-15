@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use the released software, please cite it and the associated manuscript when available."
+title: "DRAV-15: Decision-Relevant Adaptive Verification"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Aimbetov
+    given-names: Islam
+  - family-names: Kidirbaev
+    given-names: Bakhram
+  - family-names: Arziev
+    given-names: Amanbay
+  - family-names: Pirniyazov
+    given-names: Sadiqbay
+  - family-names: Reypnazarov
+    given-names: Ernazar
+  - family-names: Seydullaev
+    given-names: Suleymen
+  - family-names: Kaipbergenov
+    given-names: Azat
+  - family-names: Kamalova
+    given-names: Dilnoza
+  - family-names: Madiyarova
+    given-names: Raushan
+  - family-names: Makhmutov
+    given-names: Talgat

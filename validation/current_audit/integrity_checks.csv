@@ -1,0 +1,30 @@
+test,pass
+All zip entries have valid CRC,True
+Manifest hashes: 16 entries,True
+2160 block JSON+outcome+action triplets,True
+All per-block data/steps SHA-256 and declared row counts,True
+60480 rows / 302400 audit actions,True
+No duplicate outcome/action keys,True
+No missing values in main tables,True
+Expected city levels,True
+Expected minutes levels,True
+Expected budget levels,True
+Expected profile levels,True
+Expected scenario levels,True
+Expected seed levels,True
+Seven algorithms,True
+4 budgets in each policy block,True
+20 actions in each policy block,True
+Cross-minute identical validity and geoshift truth,True
+Within-block paired truth/oracle/reach,True
+Regret formula and nonnegativity,True
+No duplicate audited candidate per policy block,True
+Inspected-invalid counts match action logs at budgets 5/10/20,True
+Action logs paired on truth and reach,True
+Binary observation/decision change flags,True
+30 seed-level means from 72 fixed design cells,True
+Independent seed-level primary mean and t CI match supplied inference,True
+Nonmonotonic regret transition count,True
+Snapshot DRAV code hash matches configuration,True
+Snapshot confirmatory stats hash matches configuration,True
+Snapshot frozen protocol hash matches configuration,True

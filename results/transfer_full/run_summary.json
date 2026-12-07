@@ -1,0 +1,26 @@
+{
+  "mode": "FULL",
+  "completed_phase": "SENS",
+  "selected": {
+    "Tashkent": {
+      "evsi_cap": 4,
+      "outage_prior": 0.16,
+      "train_mean_regret": 0.0028160316539424662,
+      "train_cities": "Samarkand;Nukus"
+    },
+    "Samarkand": {
+      "evsi_cap": 24,
+      "outage_prior": 0.16,
+      "train_mean_regret": 0.003254241977329387,
+      "train_cities": "Tashkent;Nukus"
+    },
+    "Nukus": {
+      "evsi_cap": 24,
+      "outage_prior": 0.16,
+      "train_mean_regret": 0.0013343145585804825,
+      "train_cities": "Tashkent;Samarkand"
+    }
+  },
+  "runtime_seconds": 1585.93,
+  "warning": "Synthetic POI truth; fixed three 2.5km city AOIs; no field verification. Transfer means zero-shot hyperparameter selection, not trained GeoAI transfer."
+}

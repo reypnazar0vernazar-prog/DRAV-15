@@ -1,0 +1,224 @@
+{
+  "status": "FAIL",
+  "archive_sha256": "00f3409263e3b70773d32fcf8a610071f383d2cbf98bacd779c6b7cb269aa9db",
+  "archive_member_count": 30,
+  "required_inputs_count": 12,
+  "replays": [
+    {
+      "city": "Tashkent",
+      "minutes": 5,
+      "seed": 20281201,
+      "scenario": "model_consistent",
+      "profile": "observed_inventory",
+      "policies": [
+        "adaptive_DRAV",
+        "static_DRAV"
+      ],
+      "numeric_max_abs_difference": {
+        "regret": 6.114900252818245e-17,
+        "actual_loss": 5.551115123125783e-17,
+        "oracle_loss": 5.551115123125783e-17,
+        "posterior_loss": 0.0
+      },
+      "exact_matches": {
+        "variant_id": true,
+        "truth_validity_sha256": true,
+        "geo_shift_sha256": true,
+        "reach_sha256": true,
+        "audited_sequence_digest": true,
+        "candidate_sites": true,
+        "n_poi": true,
+        "truth_failed_groups": true,
+        "decision_changes": true
+      },
+      "status": "PASS"
+    },
+    {
+      "city": "Samarkand",
+      "minutes": 5,
+      "seed": 20281201,
+      "scenario": "model_consistent",
+      "profile": "observed_inventory",
+      "policies": [
+        "adaptive_DRAV",
+        "static_DRAV"
+      ],
+      "numeric_max_abs_difference": {
+        "regret": 0.0,
+        "actual_loss": 5.551115123125783e-17,
+        "oracle_loss": 5.551115123125783e-17,
+        "posterior_loss": 0.008156587927285519
+      },
+      "exact_matches": {
+        "variant_id": true,
+        "truth_validity_sha256": true,
+        "geo_shift_sha256": true,
+        "reach_sha256": true,
+        "audited_sequence_digest": false,
+        "candidate_sites": true,
+        "n_poi": true,
+        "truth_failed_groups": true,
+        "decision_changes": true
+      },
+      "status": "FAIL"
+    },
+    {
+      "city": "Nukus",
+      "minutes": 5,
+      "seed": 20281201,
+      "scenario": "model_consistent",
+      "profile": "observed_inventory",
+      "policies": [
+        "adaptive_DRAV",
+        "static_DRAV"
+      ],
+      "numeric_max_abs_difference": {
+        "regret": 2.775557561562892e-17,
+        "actual_loss": 0.0,
+        "oracle_loss": 0.0,
+        "posterior_loss": 0.006022487946912347
+      },
+      "exact_matches": {
+        "variant_id": true,
+        "truth_validity_sha256": true,
+        "geo_shift_sha256": true,
+        "reach_sha256": true,
+        "audited_sequence_digest": false,
+        "candidate_sites": true,
+        "n_poi": true,
+        "truth_failed_groups": true,
+        "decision_changes": true
+      },
+      "status": "FAIL"
+    }
+  ],
+  "members": {
+    "live2020/readiness_summary.csv": {
+      "bytes": 861,
+      "sha256": "baec1f2cfb4a988b80a24c04e5f8bf117808c36cc13fb80fc717f99d6457e21a"
+    },
+    "live2020/manifest.json": {
+      "bytes": 3563,
+      "sha256": "54d6fc3bbbbc094e34b945358cfb061a6b1b350254e3c01fe2e1d5a884707817"
+    },
+    "live2020/Tashkent/ghsl_pop_clip.tif": {
+      "bytes": 26210,
+      "sha256": "59b35e9a807e816734ed0794e7add1033fe8567a0b094e743cfb948a5303a944"
+    },
+    "live2020/Tashkent/overture_poi_reclassified.geojson": {
+      "bytes": 126760,
+      "sha256": "7716c0a1984f163141f34305e5fe6ff7822bc3cdd31e4bc75aaea29d5b6eb6c9"
+    },
+    "live2020/Tashkent/recovery_audit.json": {
+      "bytes": 6936,
+      "sha256": "4491a16b1785e04907127bb91c8cddf550fe8652a1454d951b7ccd51c62af051"
+    },
+    "live2020/Tashkent/overture_raw.geojson.state": {
+      "bytes": 362,
+      "sha256": "7f99563ad4424b8885a7ce837634107db72a6002de02e2a386463d11cb866d3a"
+    },
+    "live2020/Tashkent/overture_raw.geojson": {
+      "bytes": 10619382,
+      "sha256": "9609a78752a84dc48c608f4c6c557b81a9b4e347e85c7ff2e965f7a2685d32d5"
+    },
+    "live2020/Tashkent/osm_poi.geojson": {
+      "bytes": 281138,
+      "sha256": "21faa385fa5eb01eaf75cfc09ad69fb52cc60c82cc54216143a559b4533d9b23"
+    },
+    "live2020/Tashkent/osm_walk.graphml": {
+      "bytes": 28548447,
+      "sha256": "61c5ed0db525a7cdfae37ca65b912f437cf63d9f9902e93060161985cc174a06"
+    },
+    "live2020/Tashkent/overture_poi.geojson": {
+      "bytes": 124723,
+      "sha256": "62e8634dd8f19d6a9c80c6ab9ed6c0bab79c1fba7a5cfd596b4de48de52b8d96"
+    },
+    "live2020/Tashkent/audit.json": {
+      "bytes": 2614,
+      "sha256": "0a4293fc955d0fe1bb160ae180d9fcf91b981311b07bc337acbb231c9a1616f9"
+    },
+    "live2020/Nukus/ghsl_pop_clip.tif": {
+      "bytes": 25207,
+      "sha256": "4082609307c9bc06cce35f6cdb1d913ec735f374d95f89349bf4008c073395ff"
+    },
+    "live2020/Nukus/overture_poi_reclassified.geojson": {
+      "bytes": 3137,
+      "sha256": "c6cad70b0b18bf7cf55bd7e7303924acfc337bcd0cc2090366574d238cbdb050"
+    },
+    "live2020/Nukus/recovery_audit.json": {
+      "bytes": 2091,
+      "sha256": "eed10edcf0c72ae1c701b54a0bb767b19602f67b2737a66b7b48418334b3389a"
+    },
+    "live2020/Nukus/overture_raw.geojson.state": {
+      "bytes": 360,
+      "sha256": "9b436fdfcc1d9646962c9d7541598dc39135e1dadff97c67f71eba6bf4f1d484"
+    },
+    "live2020/Nukus/overture_raw.geojson": {
+      "bytes": 180134,
+      "sha256": "7ee131c3485d40d15691e1bc0afcd7d5e2bc8b4266b1c0ade6b2f3d5ae1fbbe5"
+    },
+    "live2020/Nukus/osm_poi.geojson": {
+      "bytes": 214034,
+      "sha256": "9673f93188d35005d71ca084379155147e3898f765593a99e3562dc0f165df4c"
+    },
+    "live2020/Nukus/osm_walk.graphml": {
+      "bytes": 8865066,
+      "sha256": "a6ad46c8fbd2d762f2b99c58d9d654d20ef75f65f3da294dcb115045a65148c2"
+    },
+    "live2020/Nukus/overture_poi.geojson": {
+      "bytes": 3124,
+      "sha256": "5ca9ff630fdf32f7936fac04ea8a4cfd2234da2c7c6eaae1898f0a7386edf444"
+    },
+    "live2020/Nukus/audit.json": {
+      "bytes": 2604,
+      "sha256": "06eeb731fbdbe24cae9088040b4cb2bed4982f3e1f4211b5b6caf86d4840e783"
+    },
+    "live2020/Samarkand/ghsl_pop_clip.tif": {
+      "bytes": 25475,
+      "sha256": "98aa17554382229f4d07d2c485c8e592802d8beaff2091a3e6252042cb4874b8"
+    },
+    "live2020/Samarkand/overture_poi_reclassified.geojson": {
+      "bytes": 27785,
+      "sha256": "ad23c50a25e47aa610eed34cb1efd597ed2fd381d27c666c4d6d1f978cb220e4"
+    },
+    "live2020/Samarkand/recovery_audit.json": {
+      "bytes": 3656,
+      "sha256": "295fa8322ee77f8cb77d23d9c147eb5bcdd4cd5110f08dbbfe94cb846b46c94f"
+    },
+    "live2020/Samarkand/overture_raw.geojson.state": {
+      "bytes": 362,
+      "sha256": "307e30cfb1bac6233900b06d3880fb51676ea28e9df6276d87c3db70d4416175"
+    },
+    "live2020/Samarkand/overture_raw.geojson": {
+      "bytes": 1584651,
+      "sha256": "c7b115085281e1bcb4cceed4b8bc2c52b8e00d91c1e959d4f8636a44256f1692"
+    },
+    "live2020/Samarkand/osm_poi.geojson": {
+      "bytes": 145194,
+      "sha256": "5d25cae12da15e1699b7d2a433fe9029bc577e751137575646768f2797d53579"
+    },
+    "live2020/Samarkand/osm_walk.graphml": {
+      "bytes": 12552521,
+      "sha256": "76a7f915017f93b62d051aa40664d3c83728605ec0e6c4eae7029f88a769796d"
+    },
+    "live2020/Samarkand/overture_poi.geojson": {
+      "bytes": 27300,
+      "sha256": "81c43f5139238f7ae16b1cfeca3453fb19e99290a799560ec99aa2f74bf8304f"
+    },
+    "live2020/Samarkand/audit.json": {
+      "bytes": 3721,
+      "sha256": "502bfca3b3339cd710696acc3065bd6a324237ecf7e3534c5d6a3fa86538423d"
+    },
+    "recovery_summary.csv": {
+      "bytes": 326,
+      "sha256": "95ccf81b9c50781c497da495bb077ba65b4bdaf62a30da5c204843c36dcad271"
+    }
+  },
+  "scope": "Three selected heldout cells, two policies each; excludes wall-clock runtime; not a full rerun.",
+  "repeat_check": "Identical reported replay comparisons under default thread settings and OPENBLAS_NUM_THREADS=1/OMP_NUM_THREADS=1.",
+  "unit_tests": {
+    "passed": 9,
+    "skipped": 0,
+    "note": "Original test suite after extraction of all twelve required files; frozen archive digest independently checked against archived run config."
+  }
+}

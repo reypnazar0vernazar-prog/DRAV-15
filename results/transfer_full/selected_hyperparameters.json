@@ -1,0 +1,20 @@
+{
+  "Tashkent": {
+    "evsi_cap": 4,
+    "outage_prior": 0.16,
+    "train_mean_regret": 0.0028160316539424662,
+    "train_cities": "Samarkand;Nukus"
+  },
+  "Samarkand": {
+    "evsi_cap": 24,
+    "outage_prior": 0.16,
+    "train_mean_regret": 0.003254241977329387,
+    "train_cities": "Tashkent;Nukus"
+  },
+  "Nukus": {
+    "evsi_cap": 24,
+    "outage_prior": 0.16,
+    "train_mean_regret": 0.0013343145585804825,
+    "train_cities": "Tashkent;Samarkand"
+  }
+}

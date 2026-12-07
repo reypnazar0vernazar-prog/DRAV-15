@@ -1,0 +1,120 @@
+{
+  "config": {
+    "version": "DRAV15_WP2_B2_R_v1.2_2026-11-11",
+    "wp1_sha256": "00f3409263e3b70773d32fcf8a610071f383d2cbf98bacd779c6b7cb269aa9db",
+    "source_sha256": "b96948d737812a9d916d8400f64955eb3ab09bfff376709c1158ad3ef4098c1a",
+    "wp2a_sha256": "71918657bf1cc0a8b9a7920e99ef8c115553368cfaf49acfe3ff087d6e1c79ad",
+    "seeds": 30,
+    "seed_start": 20270101,
+    "seed_end": 20270130,
+    "analysis_sha256": "248366331ff0dbfced07e3686d21f26f175d0a5bf481700e778abf4a5566474d",
+    "protocol_sha256": "139ff020b59efe6e316d7585b8565dd0c127c0478d4b8d1d752d00c0bf6b29fc",
+    "minutes": [
+      5,
+      8,
+      10
+    ],
+    "budgets": [
+      0,
+      5,
+      10,
+      20
+    ],
+    "profiles": [
+      "observed_inventory",
+      "service_stress_0.35"
+    ],
+    "scenarios": [
+      "model_consistent",
+      "spatial_heavy",
+      "source_miscalibrated",
+      "label_geo_stress"
+    ],
+    "cities": [
+      "Tashkent",
+      "Samarkand",
+      "Nukus"
+    ],
+    "evsi_cap": 12,
+    "max_sites": 80,
+    "policies": [
+      "random",
+      "adaptive_entropy",
+      "source_disagreement",
+      "spatial_stratified",
+      "marginal_coverage",
+      "static_DRAV",
+      "adaptive_DRAV"
+    ],
+    "poi_category": "grocery",
+    "population_proxy": "GHSL2020",
+    "demand_grid_m": 400,
+    "walk_mps": 1.2,
+    "geo_aoi_radius_m": 2500,
+    "equity_proxy": "spatial_quadrants",
+    "ground_truth": "synthetic_only",
+    "site_status": "hypothetical; not checked for legal or physical buildability",
+    "truth_pairing": "validity+geoshift frozen across minute thresholds",
+    "primary_comparison": "static_DRAV minus adaptive_DRAV at budget10, seed-level mean over fixed design",
+    "inference_unit": "30 Monte Carlo seeds, NOT city/scenario records; fixed 3 geographies"
+  },
+  "blocks_expected": 2160,
+  "rows_expected": 60480,
+  "blocks_completed": 2160,
+  "rows_actual": 60480,
+  "action_rows": 302400,
+  "max_budget_risk": {
+    "adaptive_DRAV": {
+      "mean_regret": 0.0015269685863320507,
+      "zero_regret_fraction": 0.763425925925926,
+      "n_cases": 2160
+    },
+    "adaptive_entropy": {
+      "mean_regret": 0.0050494458587676,
+      "zero_regret_fraction": 0.4444444444444444,
+      "n_cases": 2160
+    },
+    "marginal_coverage": {
+      "mean_regret": 0.0016672990845381598,
+      "zero_regret_fraction": 0.7458333333333333,
+      "n_cases": 2160
+    },
+    "random": {
+      "mean_regret": 0.0057597033274593215,
+      "zero_regret_fraction": 0.4203703703703704,
+      "n_cases": 2160
+    },
+    "source_disagreement": {
+      "mean_regret": 0.0019279950994950472,
+      "zero_regret_fraction": 0.7319444444444444,
+      "n_cases": 2160
+    },
+    "spatial_stratified": {
+      "mean_regret": 0.005359098657229662,
+      "zero_regret_fraction": 0.4393518518518518,
+      "n_cases": 2160
+    },
+    "static_DRAV": {
+      "mean_regret": 0.0024181735013809437,
+      "zero_regret_fraction": 0.6597222222222222,
+      "n_cases": 2160
+    }
+  },
+  "confirmatory": {
+    "analysis_version": "WP2_B2_R_v1.2_seed_level_analysis",
+    "primary_comparator": "static_DRAV",
+    "primary_budget": 10,
+    "n_independent_monte_carlo_seeds": 30,
+    "n_fixed_design_cells_per_seed": 72,
+    "primary_mean_static_minus_adaptive": 0.0007806564958073921,
+    "primary_t_ci95": [
+      0.0006272956621447317,
+      0.0009340173294700526
+    ],
+    "primary_p_two_sided_signflip": 5e-05,
+    "primary_inference_status": "SEED_LEVEL_CONDITIONAL",
+    "n_nonmonotonic_case_budget_transitions": 1010,
+    "warning": "Synthetic truth; fixed three AOIs; seed-level uncertainty only; no real-world coverage/equity generalization"
+  },
+  "warning": "ALL POI truth is synthetic, real ground-truth validation is pending. Group model is assumed, not calibrated. Service-stress and candidate sites are counterfactual."
+}

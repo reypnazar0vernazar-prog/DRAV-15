@@ -1,0 +1,18 @@
+{
+  "WP2B2R_action_diagnostics.csv": "d29d0c7bc7c9775edcfaea659cece253c6618605a77bc45678788afb87dcf0b5",
+  "WP2B2R_budget_policy.csv": "7c8ac518aa68f18a337673ea519ae22ae668db6d50338a37d44d2e486f089645",
+  "WP2B2R_by_city.csv": "ebb14a5f66d4300bbb2666a88ecdba6f3acf00887f223094d445f9c77e22e062",
+  "WP2B2R_by_minutes.csv": "8cd498fecf37785ab765befae20b49bae38ea60846e5487cdd15512646646b4e",
+  "WP2B2R_by_profile.csv": "49f67c5267ab605c2d79169162450539cb731213ffca3d3fef406b6c50d09e4d",
+  "WP2B2R_by_scenario.csv": "788d943e5c1e1e137c2b6b598d3e50c499ccc9663fa1e2ff24663ecd7b587574",
+  "WP2B2R_confirmatory_contrasts.csv": "811cc5e522f171de39dab737d62d2af1132214e9715f90d8be1328d53211e797",
+  "WP2B2R_confirmatory_seed_effects.csv": "e4dc2ebe56df6737526d210f52cccdd4d16a9222648f468b187757a64c9bf055",
+  "WP2B2R_realized_regret_increases.csv": "10407bdd82b4db1b9805d64a3be52e18f7e0e670c3ed069648459cc40d945093",
+  "WP2B2R_stratum_effects.csv": "cfb091ce530c097012aeaaecc68f87126615a4086b7497578dbf408d86f459b8",
+  "WP2B2_all_runs.csv": "9ae57a58978c4a83773b87dc3466e71c1272fb0d12edb35ed90b91b27e37d9ad",
+  "WP2B2_audit_actions.csv": "616d7854f878afd136cde0acc082acfedad6544766aedb40dec755450919c159",
+  "WP2B2_group_summary.csv": "16cd354f9a28616396e361dd02d2c0fec13db3090996a3d6023dea2d3183502d",
+  "WP2B2_paired_differences.csv": "aa8cd2134f84230d1d048690d8618960203e3eee220ed409901a295243122afd",
+  "run_config.json": "0f4b0117ff877314882b0d2a9f73519c846d3ec03f95738643f8b3f29f901253",
+  "run_summary.json": "b6d3ed53c983e6b5a2c5eadb17a95633f77e2a3ee9021f93b07669c62f7f387a"
+}

@@ -1,0 +1,115 @@
+{
+  "created_utc": "2026-11-10T05:02:53.824460+00:00",
+  "python": "3.13.18",
+  "note": "Demo records must never be presented as observed Uzbek city outcomes.",
+  "files": [
+    {
+      "city": "Tashkent",
+      "file": "Tashkent/audit.json",
+      "bytes": 2614,
+      "sha256": "0a4293fc955d0fe1bb160ae180d9fcf91b981311b07bc337acbb231c9a1616f9"
+    },
+    {
+      "city": "Tashkent",
+      "file": "Tashkent/ghsl_pop_clip.tif",
+      "bytes": 26210,
+      "sha256": "59b35e9a807e816734ed0794e7add1033fe8567a0b094e743cfb948a5303a944"
+    },
+    {
+      "city": "Tashkent",
+      "file": "Tashkent/overture_poi.geojson",
+      "bytes": 124723,
+      "sha256": "62e8634dd8f19d6a9c80c6ab9ed6c0bab79c1fba7a5cfd596b4de48de52b8d96"
+    },
+    {
+      "city": "Tashkent",
+      "file": "Tashkent/overture_raw.geojson",
+      "bytes": 10619382,
+      "sha256": "9609a78752a84dc48c608f4c6c557b81a9b4e347e85c7ff2e965f7a2685d32d5"
+    },
+    {
+      "city": "Tashkent",
+      "file": "Tashkent/overture_raw.geojson.state",
+      "bytes": 362,
+      "sha256": "7f99563ad4424b8885a7ce837634107db72a6002de02e2a386463d11cb866d3a"
+    },
+    {
+      "city": "Samarkand",
+      "file": "Samarkand/audit.json",
+      "bytes": 3721,
+      "sha256": "502bfca3b3339cd710696acc3065bd6a324237ecf7e3534c5d6a3fa86538423d"
+    },
+    {
+      "city": "Samarkand",
+      "file": "Samarkand/ghsl_pop_clip.tif",
+      "bytes": 25475,
+      "sha256": "98aa17554382229f4d07d2c485c8e592802d8beaff2091a3e6252042cb4874b8"
+    },
+    {
+      "city": "Samarkand",
+      "file": "Samarkand/osm_poi.geojson",
+      "bytes": 145677,
+      "sha256": "5bf1ba06ca5991b78681470b8cacfe8512c4f6d0d3fa56fe5ba1740123cb6190"
+    },
+    {
+      "city": "Samarkand",
+      "file": "Samarkand/osm_walk.graphml",
+      "bytes": 12552521,
+      "sha256": "76a7f915017f93b62d051aa40664d3c83728605ec0e6c4eae7029f88a769796d"
+    },
+    {
+      "city": "Samarkand",
+      "file": "Samarkand/overture_poi.geojson",
+      "bytes": 27300,
+      "sha256": "81c43f5139238f7ae16b1cfeca3453fb19e99290a799560ec99aa2f74bf8304f"
+    },
+    {
+      "city": "Samarkand",
+      "file": "Samarkand/overture_raw.geojson",
+      "bytes": 1584651,
+      "sha256": "c7b115085281e1bcb4cceed4b8bc2c52b8e00d91c1e959d4f8636a44256f1692"
+    },
+    {
+      "city": "Samarkand",
+      "file": "Samarkand/overture_raw.geojson.state",
+      "bytes": 362,
+      "sha256": "307e30cfb1bac6233900b06d3880fb51676ea28e9df6276d87c3db70d4416175"
+    },
+    {
+      "city": "Nukus",
+      "file": "Nukus/audit.json",
+      "bytes": 2604,
+      "sha256": "06eeb731fbdbe24cae9088040b4cb2bed4982f3e1f4211b5b6caf86d4840e783"
+    },
+    {
+      "city": "Nukus",
+      "file": "Nukus/ghsl_pop_clip.tif",
+      "bytes": 25207,
+      "sha256": "4082609307c9bc06cce35f6cdb1d913ec735f374d95f89349bf4008c073395ff"
+    },
+    {
+      "city": "Nukus",
+      "file": "Nukus/osm_walk.graphml",
+      "bytes": 8865066,
+      "sha256": "a6ad46c8fbd2d762f2b99c58d9d654d20ef75f65f3da294dcb115045a65148c2"
+    },
+    {
+      "city": "Nukus",
+      "file": "Nukus/overture_poi.geojson",
+      "bytes": 3124,
+      "sha256": "5ca9ff630fdf32f7936fac04ea8a4cfd2234da2c7c6eaae1898f0a7386edf444"
+    },
+    {
+      "city": "Nukus",
+      "file": "Nukus/overture_raw.geojson",
+      "bytes": 180134,
+      "sha256": "7ee131c3485d40d15691e1bc0afcd7d5e2bc8b4266b1c0ade6b2f3d5ae1fbbe5"
+    },
+    {
+      "city": "Nukus",
+      "file": "Nukus/overture_raw.geojson.state",
+      "bytes": 360,
+      "sha256": "9b436fdfcc1d9646962c9d7541598dc39135e1dadff97c67f71eba6bf4f1d484"
+    }
+  ]
+}

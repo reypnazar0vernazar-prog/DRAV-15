@@ -1,0 +1,366 @@
+{
+  "manifest_mismatches": [],
+  "block_mismatches": [],
+  "primary": {
+    "mean_gain": 0.0007806564958073921,
+    "ci95_t": [
+      0.0006272956621447317,
+      0.0009340173294700526
+    ],
+    "seed_sd": 0.00041070785551125186,
+    "seed_min": -0.00010719919248655018,
+    "seed_max": 0.001517890621120235,
+    "positive_seeds": 29,
+    "negative_seeds": 1,
+    "zero_seeds": 0,
+    "t_two_sided_p": 2.626566386828436e-11,
+    "signflip_mc_p_reported": 5e-05,
+    "wins_cells": 301,
+    "losses_cells": 81,
+    "ties_cells": 1778,
+    "n_cells": 2160
+  },
+  "by_city": [
+    {
+      "city": "Nukus",
+      "mean_gain": 0.0017814346861238833,
+      "n_cells": 720,
+      "adaptive_mean": 0.0046693431714483775,
+      "static_mean": 0.00645077785757226,
+      "wins": 187,
+      "losses": 37,
+      "ties": 496
+    },
+    {
+      "city": "Samarkand",
+      "mean_gain": 0.00012391244514298514,
+      "n_cells": 720,
+      "adaptive_mean": 0.0013003576009405554,
+      "static_mean": 0.0014242700460835405,
+      "wins": 40,
+      "losses": 26,
+      "ties": 654
+    },
+    {
+      "city": "Tashkent",
+      "mean_gain": 0.00043662235615530773,
+      "n_cells": 720,
+      "adaptive_mean": 0.0018687790372345313,
+      "static_mean": 0.0023054013933898393,
+      "wins": 74,
+      "losses": 18,
+      "ties": 628
+    }
+  ],
+  "by_minutes": [
+    {
+      "minutes": 5,
+      "mean_gain": 0.0003248304724528396,
+      "n_cells": 720,
+      "adaptive_mean": 0.001115112272427681,
+      "static_mean": 0.0014399427448805204,
+      "wins": 58,
+      "losses": 7,
+      "ties": 655
+    },
+    {
+      "minutes": 8,
+      "mean_gain": 0.0012509787969522527,
+      "n_cells": 720,
+      "adaptive_mean": 0.003205698770599179,
+      "static_mean": 0.004456677567551431,
+      "wins": 122,
+      "losses": 31,
+      "ties": 567
+    },
+    {
+      "minutes": 10,
+      "mean_gain": 0.0007661602180170839,
+      "n_cells": 720,
+      "adaptive_mean": 0.0035176687665966046,
+      "static_mean": 0.004283828984613688,
+      "wins": 121,
+      "losses": 43,
+      "ties": 556
+    }
+  ],
+  "by_profile": [
+    {
+      "profile": "observed_inventory",
+      "mean_gain": 0.0006566379075341845,
+      "n_cells": 1080,
+      "adaptive_mean": 0.002806312160076595,
+      "static_mean": 0.0034629500676107796,
+      "wins": 168,
+      "losses": 32,
+      "ties": 880
+    },
+    {
+      "profile": "service_stress_0.35",
+      "mean_gain": 0.0009046750840805995,
+      "n_cells": 1080,
+      "adaptive_mean": 0.002419341046339048,
+      "static_mean": 0.0033240161304196473,
+      "wins": 133,
+      "losses": 49,
+      "ties": 898
+    }
+  ],
+  "by_scenario": [
+    {
+      "scenario": "label_geo_stress",
+      "mean_gain": 0.0003920221532285954,
+      "n_cells": 540,
+      "adaptive_mean": 0.0037604708898137536,
+      "static_mean": 0.004152493043042349,
+      "wins": 67,
+      "losses": 29,
+      "ties": 444
+    },
+    {
+      "scenario": "model_consistent",
+      "mean_gain": 0.00017553509317412973,
+      "n_cells": 540,
+      "adaptive_mean": 0.0007548528210093307,
+      "static_mean": 0.0009303879141834605,
+      "wins": 37,
+      "losses": 13,
+      "ties": 490
+    },
+    {
+      "scenario": "source_miscalibrated",
+      "mean_gain": 0.0009654167645491421,
+      "n_cells": 540,
+      "adaptive_mean": 0.0021317468232876294,
+      "static_mean": 0.003097163587836772,
+      "wins": 95,
+      "losses": 23,
+      "ties": 422
+    },
+    {
+      "scenario": "spatial_heavy",
+      "mean_gain": 0.0015896519722777007,
+      "n_cells": 540,
+      "adaptive_mean": 0.0038042358787205724,
+      "static_mean": 0.005393887850998273,
+      "wins": 102,
+      "losses": 16,
+      "ties": 422
+    }
+  ],
+  "methods_b10": [
+    {
+      "policy": "adaptive_DRAV",
+      "mean": 0.0026128266032078213,
+      "median": 6.938893903907228e-18,
+      "count": 2160
+    },
+    {
+      "policy": "source_disagreement",
+      "mean": 0.0031066607777652296,
+      "median": 2.775557561562892e-17,
+      "count": 2160
+    },
+    {
+      "policy": "marginal_coverage",
+      "mean": 0.003169807775867453,
+      "median": 2.775557561562892e-17,
+      "count": 2160
+    },
+    {
+      "policy": "static_DRAV",
+      "mean": 0.0033934830990152132,
+      "median": 2.775557561562892e-17,
+      "count": 2160
+    },
+    {
+      "policy": "adaptive_entropy",
+      "mean": 0.005844187627733323,
+      "median": 0.0006384036386689,
+      "count": 2160
+    },
+    {
+      "policy": "random",
+      "mean": 0.005897064719945195,
+      "median": 0.00076057724405045,
+      "count": 2160
+    },
+    {
+      "policy": "spatial_stratified",
+      "mean": 0.005940290411692956,
+      "median": 0.00063938448473275,
+      "count": 2160
+    }
+  ],
+  "adaptive_budgets": [
+    {
+      "policy": "adaptive_DRAV",
+      "budget": 0,
+      "mean_regret": 0.006049106927816403,
+      "zero_share": 0.4134259259259259,
+      "mean_coverage": 0.7079761869377653,
+      "mean_gap": 0.2508681513034132
+    },
+    {
+      "policy": "adaptive_DRAV",
+      "budget": 5,
+      "mean_regret": 0.003402850111054156,
+      "zero_share": 0.6050925925925926,
+      "mean_coverage": 0.7105849900452498,
+      "mean_gap": 0.2404422104804456
+    },
+    {
+      "policy": "adaptive_DRAV",
+      "budget": 10,
+      "mean_regret": 0.0026128266032078213,
+      "zero_share": 0.6564814814814814,
+      "mean_coverage": 0.7114053738848672,
+      "mean_gap": 0.2393580522308191
+    },
+    {
+      "policy": "adaptive_DRAV",
+      "budget": 20,
+      "mean_regret": 0.0015269685863320507,
+      "zero_share": 0.763425925925926,
+      "mean_coverage": 0.7125452379179041,
+      "mean_gap": 0.2388529855744236
+    }
+  ],
+  "nonmonotonic_total": 1010,
+  "nonmonotonic_by_policy": {
+    "static_DRAV": 204,
+    "marginal_coverage": 171,
+    "source_disagreement": 164,
+    "random": 137,
+    "adaptive_entropy": 126,
+    "adaptive_DRAV": 119,
+    "spatial_stratified": 89
+  },
+  "relative_reduction_vs_static": 0.23004578865706976,
+  "config_source_sha256": "b96948d737812a9d916d8400f64955eb3ab09bfff376709c1158ad3ef4098c1a",
+  "zip_snapshot_drab2_sha256": "b96948d737812a9d916d8400f64955eb3ab09bfff376709c1158ad3ef4098c1a",
+  "config_analysis_sha256": "248366331ff0dbfced07e3686d21f26f175d0a5bf481700e778abf4a5566474d",
+  "zip_snapshot_analysis_sha256": "248366331ff0dbfced07e3686d21f26f175d0a5bf481700e778abf4a5566474d",
+  "config_protocol_sha256": "139ff020b59efe6e316d7585b8565dd0c127c0478d4b8d1d752d00c0bf6b29fc",
+  "zip_snapshot_protocol_sha256": "139ff020b59efe6e316d7585b8565dd0c127c0478d4b8d1d752d00c0bf6b29fc",
+  "checks": [
+    {
+      "test": "All zip entries have valid CRC",
+      "pass": true
+    },
+    {
+      "test": "Manifest hashes: 16 entries",
+      "pass": true
+    },
+    {
+      "test": "2160 block JSON+outcome+action triplets",
+      "pass": true
+    },
+    {
+      "test": "All per-block data/steps SHA-256 and declared row counts",
+      "pass": true
+    },
+    {
+      "test": "60480 rows / 302400 audit actions",
+      "pass": true
+    },
+    {
+      "test": "No duplicate outcome/action keys",
+      "pass": true
+    },
+    {
+      "test": "No missing values in main tables",
+      "pass": true
+    },
+    {
+      "test": "Expected city levels",
+      "pass": true
+    },
+    {
+      "test": "Expected minutes levels",
+      "pass": true
+    },
+    {
+      "test": "Expected budget levels",
+      "pass": true
+    },
+    {
+      "test": "Expected profile levels",
+      "pass": true
+    },
+    {
+      "test": "Expected scenario levels",
+      "pass": true
+    },
+    {
+      "test": "Expected seed levels",
+      "pass": true
+    },
+    {
+      "test": "Seven algorithms",
+      "pass": true
+    },
+    {
+      "test": "4 budgets in each policy block",
+      "pass": true
+    },
+    {
+      "test": "20 actions in each policy block",
+      "pass": true
+    },
+    {
+      "test": "Cross-minute identical validity and geoshift truth",
+      "pass": true
+    },
+    {
+      "test": "Within-block paired truth/oracle/reach",
+      "pass": true
+    },
+    {
+      "test": "Regret formula and nonnegativity",
+      "pass": true
+    },
+    {
+      "test": "No duplicate audited candidate per policy block",
+      "pass": true
+    },
+    {
+      "test": "Inspected-invalid counts match action logs at budgets 5/10/20",
+      "pass": true
+    },
+    {
+      "test": "Action logs paired on truth and reach",
+      "pass": true
+    },
+    {
+      "test": "Binary observation/decision change flags",
+      "pass": true
+    },
+    {
+      "test": "30 seed-level means from 72 fixed design cells",
+      "pass": true
+    },
+    {
+      "test": "Independent seed-level primary mean and t CI match supplied inference",
+      "pass": true
+    },
+    {
+      "test": "Nonmonotonic regret transition count",
+      "pass": true
+    },
+    {
+      "test": "Snapshot DRAV code hash matches configuration",
+      "pass": true
+    },
+    {
+      "test": "Snapshot confirmatory stats hash matches configuration",
+      "pass": true
+    },
+    {
+      "test": "Snapshot frozen protocol hash matches configuration",
+      "pass": true
+    }
+  ],
+  "pass_count": 29,
+  "check_count": 29
+}

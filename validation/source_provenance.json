@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "drav_b2.py": true,
+    "wp2a_core.py": true,
+    "confirmatory_stats.py": true,
+    "FROZEN_CONFIRMATORY_PROTOCOL_v1_2.md": true,
+    "transfer/WP2_C_PROTOCOL_v1_0.md": true,
+    "transfer/drav_b2.py": true,
+    "transfer/wp2a_core.py": true,
+    "transfer/wp2c_engine.py": true,
+    "wp1_input_both_configs": true
+  },
+  "original_confirmatory_zip_sha256": "2ce8f52ca9489ba4c3829b7f572a179f623f1fc3d26f50721bd2d669e3e729f2",
+  "frozen_input_sha256": "00f3409263e3b70773d32fcf8a610071f383d2cbf98bacd779c6b7cb269aa9db",
+  "frozen_input_in_repository": false
+}
